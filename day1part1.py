@@ -7,4 +7,3 @@ for x in data:
     counts[int(x)] += 1
 sorted_counts = list(sorted(counts.items(), key=lambda item: item[1], reverse=True))
 print(sorted_counts[0][0]*sorted_counts[1][0]*sorted_counts[2][0])
-print(sorted_counts[-1][0]*sorted_counts[-2][0]*sorted_counts[-3][0])
